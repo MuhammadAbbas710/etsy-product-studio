@@ -1,0 +1,6 @@
+libreoffice-calc
+fonts-dejavu-core
+fonts-liberation
+fonts-crosextra-carlito
+ffmpeg
+poppler-utils

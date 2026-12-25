@@ -1,0 +1,12 @@
+streamlit>=1.50,<2
+google-genai>=1.0
+openpyxl>=3.1,<4
+pandas>=2.2
+numpy>=1.26
+pillow>=10.4
+pydantic>=2.6,<3
+reportlab>=4.0
+moviepy>=2.0,<3
+imageio-ffmpeg>=0.5
+gTTS>=2.5
+pymupdf>=1.24
